@@ -1,0 +1,483 @@
+{
+  "name": "2026-12-06.csv",
+  "sha256": "07d4e571f61829ed77a22b90f339a8ce78656cd212bc325aa64ba36a718ef53a",
+  "origin": "export",
+  "fetched_at": "2026-12-06T22:44:56.509Z",
+  "date": "2026-12-06",
+  "reused_existing_file": false,
+  "export": {
+    "bytes": 41037280,
+    "seconds": 151.5,
+    "content_type": "text/csv;x-mes-message-type=\"mindbreeze.api.v2.ExportResponse\";charset=utf-8"
+  },
+  "accepted": true,
+  "quarantined": false,
+  "quarantine_reasons": [],
+  "stats": {
+    "documents": 149148,
+    "distinct_bates": 149148,
+    "duplicates": 0,
+    "pages": 447572,
+    "pdf_bytes": 57976547229,
+    "boxes": 114,
+    "folders": 4177,
+    "blank_box_name": 124721,
+    "blank_folder_name": 125798,
+    "pdf_bytes_median": 84405,
+    "pdf_bytes_p99": 4374187,
+    "pdf_bytes_max": 377056038,
+    "over_100mb": 24,
+    "max_pages": 681,
+    "max_bates_end": 458041,
+    "bates_gaps": 836,
+    "bates_gap_numbers": 10469,
+    "bates_overlaps": 0,
+    "page_count_vs_bates_mismatch": 0,
+    "by_agency": {
+      "Administrative Trials and Hearings, Office of": {
+        "documents": 10,
+        "pages": 499,
+        "bytes": 36967395
+      },
+      "Aging, Dept. for the": {
+        "documents": 4,
+        "pages": 9,
+        "bytes": 721924
+      },
+      "Buildings, Dept. of": {
+        "documents": 25,
+        "pages": 309,
+        "bytes": 21814658
+      },
+      "Chief Medical Examiner, Office of": {
+        "documents": 11,
+        "pages": 401,
+        "bytes": 33380457
+      },
+      "Children's Services, Administration for": {
+        "documents": 38,
+        "pages": 227,
+        "bytes": 17248702
+      },
+      "Citywide Administrative Services, Dept. of": {
+        "documents": 3790,
+        "pages": 10092,
+        "bytes": 588630064
+      },
+      "Collective Bargaining, Office of": {
+        "documents": 2,
+        "pages": 3,
+        "bytes": 202343
+      },
+      "Design and Construction, Dept. of": {
+        "documents": 14954,
+        "pages": 24049,
+        "bytes": 1914642011
+      },
+      "Education, Dept. of": {
+        "documents": 71602,
+        "pages": 133423,
+        "bytes": 10430679724
+      },
+      "Emergency Management, Office of": {
+        "documents": 873,
+        "pages": 3055,
+        "bytes": 170123750
+      },
+      "Environmental Conservation, Dept. of": {
+        "documents": 1,
+        "pages": 2,
+        "bytes": 153135
+      },
+      "Environmental Protection, Dept. of": {
+        "documents": 43338,
+        "pages": 234953,
+        "bytes": 41678749336
+      },
+      "Fire Department": {
+        "documents": 937,
+        "pages": 2964,
+        "bytes": 234046725
+      },
+      "Health and Mental Hygiene, Dept. of": {
+        "documents": 3501,
+        "pages": 16377,
+        "bytes": 1139514984
+      },
+      "Housing Development Corporation": {
+        "documents": 2,
+        "pages": 10,
+        "bytes": 592179
+      },
+      "Housing Preservation and Development, Dept. of": {
+        "documents": 102,
+        "pages": 563,
+        "bytes": 35223468
+      },
+      "Information Technology and Telecommunications, Dept. of": {
+        "documents": 5,
+        "pages": 10,
+        "bytes": 447944
+      },
+      "Labor Relations, Office of": {
+        "documents": 450,
+        "pages": 536,
+        "bytes": 50042194
+      },
+      "Law Department": {
+        "documents": 2103,
+        "pages": 3980,
+        "bytes": 324011067
+      },
+      "Management and Budget, Office of": {
+        "documents": 558,
+        "pages": 1791,
+        "bytes": 128671019
+      },
+      "Mayor, Office of the": {
+        "documents": 156,
+        "pages": 392,
+        "bytes": 26378836
+      },
+      "Parks and Recreation, Dept. of": {
+        "documents": 2,
+        "pages": 3,
+        "bytes": 263957
+      },
+      "Police Department": {
+        "documents": 9,
+        "pages": 80,
+        "bytes": 6659992
+      },
+      "Records and Information Services, Dept. of": {
+        "documents": 27,
+        "pages": 2102,
+        "bytes": 76401463
+      },
+      "Sanitation, Dept. of": {
+        "documents": 529,
+        "pages": 1073,
+        "bytes": 70147708
+      },
+      "School Construction Authority": {
+        "documents": 1822,
+        "pages": 3389,
+        "bytes": 264181538
+      },
+      "Small Business Services, Dept. of": {
+        "documents": 1,
+        "pages": 1,
+        "bytes": 92242
+      },
+      "Transportation, Dept. of": {
+        "documents": 206,
+        "pages": 2285,
+        "bytes": 184843718
+      },
+      "Unknown Agency": {
+        "documents": 4090,
+        "pages": 4994,
+        "bytes": 541714696
+      }
+    },
+    "by_volume": {
+      "NYC-WTC0001": {
+        "documents": 133,
+        "pages": 3412,
+        "bytes": 2284277733
+      },
+      "NYC-WTC0002": {
+        "documents": 4998,
+        "pages": 54746,
+        "bytes": 5596729300
+      },
+      "NYC-WTC0003": {
+        "documents": 3355,
+        "pages": 34508,
+        "bytes": 3496216576
+      },
+      "NYC-WTC0004": {
+        "documents": 7212,
+        "pages": 39575,
+        "bytes": 17324128248
+      },
+      "NYC-WTC0005": {
+        "documents": 19,
+        "pages": 1493,
+        "bytes": 55918514
+      },
+      "NYC-WTC0006": {
+        "documents": 4920,
+        "pages": 24657,
+        "bytes": 5241221134
+      },
+      "NYC-WTC0007": {
+        "documents": 2991,
+        "pages": 7518,
+        "bytes": 427470831
+      },
+      "NYC-WTC0008": {
+        "documents": 39939,
+        "pages": 57102,
+        "bytes": 4209376333
+      },
+      "NYC-WTC0009": {
+        "documents": 84763,
+        "pages": 216684,
+        "bytes": 16388830298
+      },
+      "NYC-WTC0010": {
+        "documents": 818,
+        "pages": 7877,
+        "bytes": 2952378262
+      }
+    },
+    "by_source": {
+      "(null)": {
+        "documents": 124702,
+        "pages": 273786,
+        "bytes": 20598206631
+      },
+      "DEP Hard Copies (68 Boxes)": {
+        "documents": 21392,
+        "pages": 163396,
+        "bytes": 36821654192
+      },
+      "DORIS Giuliani": {
+        "documents": 27,
+        "pages": 2102,
+        "bytes": 76401463
+      },
+      "WTC 7": {
+        "documents": 3027,
+        "pages": 8288,
+        "bytes": 480284943
+      }
+    }
+  },
+  "facet_check": {
+    "mismatches": 0,
+    "production_volume": {
+      "NYC-WTC0001": {
+        "catalog": 133,
+        "facet": 133,
+        "delta": 0
+      },
+      "NYC-WTC0002": {
+        "catalog": 4998,
+        "facet": 4998,
+        "delta": 0
+      },
+      "NYC-WTC0003": {
+        "catalog": 3355,
+        "facet": 3355,
+        "delta": 0
+      },
+      "NYC-WTC0004": {
+        "catalog": 7212,
+        "facet": 7212,
+        "delta": 0
+      },
+      "NYC-WTC0005": {
+        "catalog": 19,
+        "facet": 19,
+        "delta": 0
+      },
+      "NYC-WTC0006": {
+        "catalog": 4920,
+        "facet": 4920,
+        "delta": 0
+      },
+      "NYC-WTC0007": {
+        "catalog": 2991,
+        "facet": 2991,
+        "delta": 0
+      },
+      "NYC-WTC0008": {
+        "catalog": 39939,
+        "facet": 39939,
+        "delta": 0
+      },
+      "NYC-WTC0009": {
+        "catalog": 84763,
+        "facet": 84763,
+        "delta": 0
+      },
+      "NYC-WTC0010": {
+        "catalog": 818,
+        "facet": 818,
+        "delta": 0
+      }
+    },
+    "agency": {
+      "Administrative Trials and Hearings, Office of": {
+        "catalog": 10,
+        "facet": 10,
+        "delta": 0
+      },
+      "Aging, Dept. for the": {
+        "catalog": 4,
+        "facet": 4,
+        "delta": 0
+      },
+      "Buildings, Dept. of": {
+        "catalog": 25,
+        "facet": 25,
+        "delta": 0
+      },
+      "Chief Medical Examiner, Office of": {
+        "catalog": 11,
+        "facet": 11,
+        "delta": 0
+      },
+      "Children's Services, Administration for": {
+        "catalog": 38,
+        "facet": 38,
+        "delta": 0
+      },
+      "Citywide Administrative Services, Dept. of": {
+        "catalog": 3790,
+        "facet": 3790,
+        "delta": 0
+      },
+      "Collective Bargaining, Office of": {
+        "catalog": 2,
+        "facet": 2,
+        "delta": 0
+      },
+      "Design and Construction, Dept. of": {
+        "catalog": 14954,
+        "facet": 14954,
+        "delta": 0
+      },
+      "Education, Dept. of": {
+        "catalog": 71602,
+        "facet": 71602,
+        "delta": 0
+      },
+      "Emergency Management, Office of": {
+        "catalog": 873,
+        "facet": 873,
+        "delta": 0
+      },
+      "Environmental Conservation, Dept. of": {
+        "catalog": 1,
+        "facet": 1,
+        "delta": 0
+      },
+      "Environmental Protection, Dept. of": {
+        "catalog": 43338,
+        "facet": 43338,
+        "delta": 0
+      },
+      "Fire Department": {
+        "catalog": 937,
+        "facet": 937,
+        "delta": 0
+      },
+      "Health and Mental Hygiene, Dept. of": {
+        "catalog": 3501,
+        "facet": 3501,
+        "delta": 0
+      },
+      "Housing Development Corporation": {
+        "catalog": 2,
+        "facet": 2,
+        "delta": 0
+      },
+      "Housing Preservation and Development, Dept. of": {
+        "catalog": 102,
+        "facet": 102,
+        "delta": 0
+      },
+      "Information Technology and Telecommunications, Dept. of": {
+        "catalog": 5,
+        "facet": 5,
+        "delta": 0
+      },
+      "Labor Relations, Office of": {
+        "catalog": 450,
+        "facet": 450,
+        "delta": 0
+      },
+      "Law Department": {
+        "catalog": 2103,
+        "facet": 2103,
+        "delta": 0
+      },
+      "Management and Budget, Office of": {
+        "catalog": 558,
+        "facet": 558,
+        "delta": 0
+      },
+      "Mayor, Office of the": {
+        "catalog": 156,
+        "facet": 156,
+        "delta": 0
+      },
+      "Parks and Recreation, Dept. of": {
+        "catalog": 2,
+        "facet": 2,
+        "delta": 0
+      },
+      "Police Department": {
+        "catalog": 9,
+        "facet": 9,
+        "delta": 0
+      },
+      "Records and Information Services, Dept. of": {
+        "catalog": 27,
+        "facet": 27,
+        "delta": 0
+      },
+      "Sanitation, Dept. of": {
+        "catalog": 529,
+        "facet": 529,
+        "delta": 0
+      },
+      "School Construction Authority": {
+        "catalog": 1822,
+        "facet": 1822,
+        "delta": 0
+      },
+      "Small Business Services, Dept. of": {
+        "catalog": 1,
+        "facet": 1,
+        "delta": 0
+      },
+      "Transportation, Dept. of": {
+        "catalog": 206,
+        "facet": 206,
+        "delta": 0
+      },
+      "Unknown Agency": {
+        "catalog": 4090,
+        "facet": 4090,
+        "delta": 0
+      }
+    },
+    "source": {
+      "(null)": {
+        "catalog": 124702,
+        "facet": 124702,
+        "delta": 0
+      },
+      "DEP Hard Copies (68 Boxes)": {
+        "catalog": 21392,
+        "facet": 21392,
+        "delta": 0
+      },
+      "DORIS Giuliani": {
+        "catalog": 27,
+        "facet": 27,
+        "delta": 0
+      },
+      "WTC 7": {
+        "catalog": 3027,
+        "facet": 3027,
+        "delta": 0
+      }
+    }
+  },
+  "diff_vs_previous": null
+}
